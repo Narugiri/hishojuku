@@ -1,0 +1,12 @@
+{
+  "files": {
+    "main.js": "/hishojuku/static/js/main.09ec17c0.js",
+    "static/js/453.900db264.chunk.js": "/hishojuku/static/js/453.900db264.chunk.js",
+    "index.html": "/hishojuku/index.html",
+    "main.09ec17c0.js.map": "/hishojuku/static/js/main.09ec17c0.js.map",
+    "453.900db264.chunk.js.map": "/hishojuku/static/js/453.900db264.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.09ec17c0.js"
+  ]
+}
