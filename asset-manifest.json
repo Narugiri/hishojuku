@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/hishojuku/static/css/main.f4e8710f.css",
-    "main.js": "/hishojuku/static/js/main.1998d46c.js",
+    "main.css": "/hishojuku/static/css/main.804d1b67.css",
+    "main.js": "/hishojuku/static/js/main.76f83834.js",
     "static/js/453.900db264.chunk.js": "/hishojuku/static/js/453.900db264.chunk.js",
     "index.html": "/hishojuku/index.html",
-    "main.f4e8710f.css.map": "/hishojuku/static/css/main.f4e8710f.css.map",
-    "main.1998d46c.js.map": "/hishojuku/static/js/main.1998d46c.js.map",
+    "main.804d1b67.css.map": "/hishojuku/static/css/main.804d1b67.css.map",
+    "main.76f83834.js.map": "/hishojuku/static/js/main.76f83834.js.map",
     "453.900db264.chunk.js.map": "/hishojuku/static/js/453.900db264.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.f4e8710f.css",
-    "static/js/main.1998d46c.js"
+    "static/css/main.804d1b67.css",
+    "static/js/main.76f83834.js"
   ]
 }
